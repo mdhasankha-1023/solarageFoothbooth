@@ -8,7 +8,9 @@
     "@wix/design-system": "^1.0.0",
     "@wix/sdk": "^1.21.5",
     "@wix/sdk-react": "^1.0.2",
-    "@wix/wix-ui-icons-common": "^3.0.0"
+    "@wix/wix-ui-icons-common": "^3.0.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "@types/react": "^16.0.0",
@@ -22,9 +24,9 @@
   },
   "scripts": {
     "wix": "wix",
-    "build": "wix app build",
+    "build": "node init && wix app build",
     "release": "wix app release",
-    "dev": "wix app dev",
+    "dev": "node init && wix app dev",
     "preview": "wix app preview",
     "generate": "wix app generate",
     "logs": "wix app logs",
